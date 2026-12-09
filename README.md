@@ -1,2 +1,2 @@
 # web-checkout-experience
-<button>Pay Now</button>
+<button>Pay Now!</button>
